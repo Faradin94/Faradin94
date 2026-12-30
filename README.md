@@ -6,6 +6,8 @@ I build AI tools that help people check an answer, compare prompt versions and d
 
 ## Selected projects
 
+[KnowledgeOS](https://github.com/Faradin94/KnowledgeOS) · [PromptBench](https://github.com/Faradin94/PromptBench) · [AgentFlow AI](https://github.com/Faradin94/AgentFlow-AI) · [ReelPilot AI](https://github.com/Faradin94/ReelPilot-AI) · [GroundedCheck](https://github.com/Faradin94/GroundedCheck)
+
 ### [KnowledgeOS](https://github.com/Faradin94/KnowledgeOS) · Document intelligence
 
 When a leave policy changes, a convincing answer can still cite an outdated rule. KnowledgeOS lets readers open the **exact document version and passage** behind an answer. It combines keyword and vector search, reranks results and checks access permissions.
@@ -30,6 +32,22 @@ All **60 offline scenarios** matched their expected outcomes across support, inv
 
 [Review the architecture](https://github.com/Faradin94/AgentFlow-AI#architecture) · [Browse the interface](https://github.com/Faradin94/AgentFlow-AI#interface-gallery)
 
+### [ReelPilot AI](https://github.com/Faradin94/ReelPilot-AI) · Local video editing
+
+ReelPilot turns a long recording into captioned clips for an editor to review. Faster-Whisper timestamps the speech, Qwen selects highlights **within those timestamps**, and FFmpeg renders the vertical drafts.
+
+In a local CPU test, ReelPilot turned a 68-second synthetic recording into **two captioned reels** at 720 × 1280. All 14 unit tests and 10 integration checks passed.
+
+[View the studio](https://github.com/Faradin94/ReelPilot-AI#visual-showcase) · [Compare the source and clips](https://github.com/Faradin94/ReelPilot-AI#product-walkthrough)
+
+### [GroundedCheck](https://github.com/Faradin94/GroundedCheck) · AI answer verification
+
+A store allows 30 days for returns and 14 days for exchanges. If an AI reply promises 30 days for both, GroundedCheck flags the exchange claim and shows **the policy sentence that contradicts it**. It also flags claims the policy leaves unanswered, such as whether shipping is free.
+
+The public Python checker passed **18 of 18 automated tests**. The premium web app lets reviewers inspect each claim alongside its evidence on desktop and mobile.
+
+[See the policy example](https://github.com/Faradin94/GroundedCheck#see-it-in-action) · [Explore the premium interface](https://github.com/Faradin94/GroundedCheck#premium-product-gallery)
+
 ## Technical skills
 
 | Area | Tools and techniques I use |
@@ -37,6 +55,7 @@ All **60 offline scenarios** matched their expected outcomes across support, inv
 | Retrieval and document AI | RAG, embeddings, hybrid search, reranking, pgvector, ONNX, OCR |
 | Prompt engineering and evaluation | Prompt versioning, paired experiments, JSON Schema, regression tests, error analysis |
 | Agent orchestration | LangGraph, Model Context Protocol (MCP), tool validation, checkpoints, human approval |
+| Video and speech | Faster-Whisper, Qwen2.5, FFmpeg, timestamped transcripts, caption rendering |
 | Backend and data | Python, FastAPI, Pydantic, REST APIs, PostgreSQL, SQLite, pandas |
 | Interfaces and testing | React, TypeScript, Vite, React Flow, Server-Sent Events, pytest, Playwright |
 
