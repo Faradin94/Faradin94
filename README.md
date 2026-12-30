@@ -1,8 +1,10 @@
-![Fardin Awati — Applied AI engineering · Retrieval, evaluation and automation](portfolio.svg)
+![Fardin Awati — Applied AI engineering. Generative AI, RAG, AI agents, LLM evaluation and automation.](overview-card.svg)
 
-I build AI tools that help people trace answers to sources, test prompts, review automated decisions and edit video locally.
+I build software that lets people **inspect the evidence behind an AI decision**. My projects cover document search, prompt evaluation, supervised workflows, local video editing and claim verification.
 
-**Based in India** · Open to applied AI engineering, LLM evaluation and full-stack AI roles.
+**India** · Open to engineering roles, freelance work and technical collaborations · [LinkedIn](https://www.linkedin.com/in/mr-fardin-a-47b167175) · [Contact me](mailto:fardinawati82@gmail.com?subject=Fardin%20Awati%20walkthrough)
+
+[Projects](#selected-projects) · [Results](#engineering-results) · [Skills](#technical-skills) · [How I build](#engineering-approach) · [Contact](#contact)
 
 ## Selected projects
 
@@ -18,7 +20,7 @@ Search internal documents and open the **exact version and passage** behind an a
 
 On eight difficult development questions, hybrid retrieval with reranking answered **5 of 8** correctly, up from **1 of 8** with semantic search alone.
 
-[See a cited answer](https://github.com/Faradin94/KnowledgeOS#document-grounded-ai-assistant) · [Explore the evaluation](https://github.com/Faradin94/KnowledgeOS/blob/main/EVALUATION.md)
+[See a cited answer](https://github.com/Faradin94/KnowledgeOS#document-grounded-ai-assistant) · [Explore the evaluation](https://github.com/Faradin94/KnowledgeOS/blob/main/EVALUATION.md) · [Architecture](https://github.com/Faradin94/KnowledgeOS#architecture)
 
 ---
 
@@ -32,7 +34,7 @@ Compare prompt versions on the same examples and inspect **which answers changed
 
 In a scripted offline comparison, the revised prompt passed **72 of 81 cases**, up from **53 of 81**, with no new failures.
 
-[Compare the runs](https://github.com/Faradin94/PromptBench#offline-benchmark) · [Inspect a case](https://github.com/Faradin94/PromptBench#case-inspector)
+[Compare the runs](https://github.com/Faradin94/PromptBench#offline-benchmark) · [Inspect a case](https://github.com/Faradin94/PromptBench#case-inspector) · [Architecture](https://github.com/Faradin94/PromptBench#architecture)
 
 ---
 
@@ -60,7 +62,7 @@ Turn a long recording into **captioned clips** for an editor to review. Faster-W
 
 In a local CPU test, a 68-second synthetic recording produced **two 720 × 1280 reels**. All 14 unit tests and 10 integration checks passed.
 
-[View the studio](https://github.com/Faradin94/ReelPilot-AI#visual-showcase) · [Compare the source and clips](https://github.com/Faradin94/ReelPilot-AI#product-walkthrough)
+[View the studio](https://github.com/Faradin94/ReelPilot-AI#visual-showcase) · [Compare the source and clips](https://github.com/Faradin94/ReelPilot-AI#product-walkthrough) · [Architecture](https://github.com/Faradin94/ReelPilot-AI#architecture)
 
 ---
 
@@ -74,17 +76,43 @@ Check AI answers **one claim at a time**. If a policy allows 30 days for returns
 
 The public Python checker passed **18 of 18 automated tests**. The screenshot shows the private premium interface for desktop and mobile review.
 
-[See the policy example](https://github.com/Faradin94/GroundedCheck#see-it-in-action) · [Explore the premium interface](https://github.com/Faradin94/GroundedCheck#premium-product-gallery)
+[See the policy example](https://github.com/Faradin94/GroundedCheck#see-it-in-action) · [Explore the premium interface](https://github.com/Faradin94/GroundedCheck#premium-product-gallery) · [Architecture](https://github.com/Faradin94/GroundedCheck#architecture-and-engineering-decisions) · [Presentation](https://github.com/Faradin94/GroundedCheck/blob/main/docs/GroundedCheck-Manager.pptx)
+
+## Engineering results
+
+Each row measures a different task. The links open the experiment details, including what the tests could miss.
+
+| Project | What I checked | Recorded result |
+| --- | --- | --- |
+| KnowledgeOS | Difficult document questions | [1 → 5 correct out of 8](https://github.com/Faradin94/KnowledgeOS/blob/main/EVALUATION.md) with hybrid retrieval and reranking |
+| PromptBench | Same cases, two prompts | [19 more passes](https://github.com/Faradin94/PromptBench#offline-benchmark) across 81 scripted cases, no regressions |
+| AgentFlow AI | Expected workflow outcomes | [60 of 60 matched](https://github.com/Faradin94/AgentFlow-AI#offline-evaluation), including 27 expected failures and 3 rejections |
+| ReelPilot AI | Local speech, selection and rendering | [35.55 seconds](https://github.com/Faradin94/ReelPilot-AI#verified-development-results) to process a 67.917-second synthetic video |
+| GroundedCheck | Private premium evaluation | [28 of 30 classifications correct](https://github.com/Faradin94/GroundedCheck/blob/main/docs/results.md) on a small synthetic set |
+
+I used AI coding tools during development. These projects use fictional examples and controlled tests. Production performance and commercial impact remain unmeasured.
 
 ## Technical skills
 
-| Area | Tools and techniques I use |
-| --- | --- |
-| Retrieval and document AI | RAG, embeddings, hybrid search, reranking, pgvector, ONNX, OCR |
-| Prompt engineering and evaluation | Prompt versioning, paired experiments, JSON Schema, regression tests, error analysis |
-| Agent orchestration | LangGraph, Model Context Protocol (MCP), tool validation, checkpoints, human approval |
-| Video and speech | Faster-Whisper, Qwen2.5, FFmpeg, timestamped transcripts, caption rendering |
-| Backend and data | Python, FastAPI, Pydantic, REST APIs, PostgreSQL, SQLite, pandas |
-| Interfaces and testing | React, TypeScript, Vite, React Flow, Server-Sent Events, pytest, Playwright |
+| Engineering area | Tools and techniques | Example |
+| --- | --- | --- |
+| Document AI | RAG, hybrid search, ONNX, OCR, pgvector | [Opening a cited passage](https://github.com/Faradin94/KnowledgeOS#document-grounded-ai-assistant) |
+| LLM evaluation | Prompt versioning, JSON Schema, regression tests | [Inspecting case failures](https://github.com/Faradin94/PromptBench#case-inspector) |
+| Agent workflows | LangGraph, MCP, SQL checkpoints, human approval | [Validating an action](https://github.com/Faradin94/AgentFlow-AI#architecture) |
+| Local inference | Faster-Whisper, Qwen2.5, FFmpeg | [Editing captioned video](https://github.com/Faradin94/ReelPilot-AI#product-walkthrough) |
+| Backend and data | Python, FastAPI, Pydantic, PostgreSQL, SQLite | [Experiment execution](https://github.com/Faradin94/PromptBench#architecture) |
+| Interfaces and testing | React, TypeScript, pytest, Playwright | [Testing document review](https://github.com/Faradin94/KnowledgeOS#development-and-checks) |
+| AI reliability | Evidence matching, numerical checks, unittest | [Detecting a policy contradiction](https://github.com/Faradin94/GroundedCheck#see-it-in-action) |
 
-These AI-assisted portfolio projects use fictional data. The results above describe local development and offline tests. Live model quality and production impact remain unmeasured.
+## Engineering approach
+
+1. **Define the decision.** Identify who uses the result, what can go wrong and how to measure a useful outcome.
+2. **Build the smallest complete workflow.** Connect the interface, storage and model or rules. Keep the evidence available for review.
+3. **Test the boundaries.** Compare against a baseline, trace failures and rerun the cases that passed before.
+4. **Document the trade-offs.** Publish the test conditions, known failure cases and next experiment.
+
+## Contact
+
+For a technical interview or project walkthrough, send me the project name and the workflow you want to explore. I can walk through a test case, an architecture choice or a failure and how I investigated it.
+
+[LinkedIn](https://www.linkedin.com/in/mr-fardin-a-47b167175) · [Email Fardin](mailto:fardinawati82@gmail.com?subject=AI%20engineering%20portfolio) · [Trading software portfolio](https://github.com/Faradin94/Mr-FardinAlgo)
