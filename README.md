@@ -1,50 +1,78 @@
 ![Fardin Awati — Applied AI engineering · Retrieval, evaluation and automation](portfolio.svg)
 
-I build AI tools that help people check an answer, compare prompt versions and decide when an automated action should go ahead. I work across the stack, from the retrieval logic behind a response to the interface where a reviewer checks the evidence.
+I build AI tools that help people trace answers to sources, test prompts, review automated decisions and edit video locally.
 
-**Based in India** · Interested in applied AI engineering, LLM evaluation and full-stack AI development roles.
+**Based in India** · Open to applied AI engineering, LLM evaluation and full-stack AI roles.
 
 ## Selected projects
 
-[KnowledgeOS](https://github.com/Faradin94/KnowledgeOS) · [PromptBench](https://github.com/Faradin94/PromptBench) · [AgentFlow AI](https://github.com/Faradin94/AgentFlow-AI) · [ReelPilot AI](https://github.com/Faradin94/ReelPilot-AI) · [GroundedCheck](https://github.com/Faradin94/GroundedCheck)
+[KnowledgeOS](#knowledgeos--document-intelligence) · [PromptBench](#promptbench--prompt-evaluation) · [AgentFlow AI](#agentflow-ai--workflow-automation) · [ReelPilot AI](#reelpilot-ai--local-video-editing) · [GroundedCheck](#groundedcheck--ai-answer-verification)
 
 ### [KnowledgeOS](https://github.com/Faradin94/KnowledgeOS) · Document intelligence
 
-When a leave policy changes, a convincing answer can still cite an outdated rule. KnowledgeOS lets readers open the **exact document version and passage** behind an answer. It combines keyword and vector search, reranks results and checks access permissions.
+![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-15253E?style=flat&logo=react&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345779?style=flat&logo=postgresql&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-5C4BA4?style=flat)
 
-On eight challenging questions in the development benchmark, hybrid retrieval with reranking answered **5 of 8** correctly, compared with **1 of 8** for semantic search alone.
+Search internal documents and open the **exact version and passage** behind an answer. KnowledgeOS combines keyword and vector search, reranks matches and checks access permissions.
+
+[![KnowledgeOS dashboard with document search, recent uploads and document categories](https://raw.githubusercontent.com/Faradin94/KnowledgeOS/main/docs/screenshots/dashboard-light.webp)](https://github.com/Faradin94/KnowledgeOS)
+
+On eight difficult development questions, hybrid retrieval with reranking answered **5 of 8** correctly, up from **1 of 8** with semantic search alone.
 
 [See a cited answer](https://github.com/Faradin94/KnowledgeOS#document-grounded-ai-assistant) · [Explore the evaluation](https://github.com/Faradin94/KnowledgeOS/blob/main/EVALUATION.md)
 
+---
+
 ### [PromptBench](https://github.com/Faradin94/PromptBench) · Prompt evaluation
 
-A prompt revision can fix billing tickets while breaking delivery routing. PromptBench runs both versions against the same cases and shows **which individual answers changed**. One failure came from reading the list of possible labels as part of a customer’s message.
+![Python](https://img.shields.io/badge/Python-244C78?style=flat&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-245ECB?style=flat&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-15253E?style=flat&logo=react&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-13597D?style=flat&logo=sqlite&logoColor=white)
 
-In a scripted offline comparison, the revision passed **72 of 81** development cases, up from **53 of 81**, with no newly failing cases.
+Compare prompt versions on the same examples and inspect **which answers changed**. One routing error came from treating the list of allowed labels as part of a customer’s message.
+
+[![PromptBench dashboard showing task performance, pass rate and failure categories](https://raw.githubusercontent.com/Faradin94/PromptBench/main/PromptBench-Dashboard.jpg)](https://github.com/Faradin94/PromptBench)
+
+In a scripted offline comparison, the revised prompt passed **72 of 81 cases**, up from **53 of 81**, with no new failures.
 
 [Compare the runs](https://github.com/Faradin94/PromptBench#offline-benchmark) · [Inspect a case](https://github.com/Faradin94/PromptBench#case-inspector)
 
+---
+
 ### [AgentFlow AI](https://github.com/Faradin94/AgentFlow-AI) · Workflow automation
 
-For a damaged order, AgentFlow checks the customer record, retrieves the policy through MCP and pauses for review. The reviewer sees the proposed reply and supporting evidence. Before updating the sandbox ticket, the server checks that **the action still matches the approved proposal**.
+![LangGraph](https://img.shields.io/badge/LangGraph-145B59?style=flat&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-5C4BA4?style=flat) ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-15253E?style=flat&logo=react&logoColor=white)
 
-All **60 offline scenarios** matched their expected outcomes across support, invoices, sales and email. That included 30 completions, 27 expected failures and 3 reviewer rejections.
+Review a proposed customer reply alongside the order record and policy. Before updating a sandbox ticket, the server checks that **the action still matches the approved proposal**.
+
+[![AgentFlow AI workflow editor showing a support task from classification through review and commit](https://raw.githubusercontent.com/Faradin94/AgentFlow-AI/main/Builder.png)](https://github.com/Faradin94/AgentFlow-AI)
+
+All **60 offline scenarios** matched expectations, including 30 completions, 27 expected failures and 3 reviewer rejections.
 
 [Review the architecture](https://github.com/Faradin94/AgentFlow-AI#architecture) · [Browse the interface](https://github.com/Faradin94/AgentFlow-AI#interface-gallery)
 
+---
+
 ### [ReelPilot AI](https://github.com/Faradin94/ReelPilot-AI) · Local video editing
 
-ReelPilot turns a long recording into captioned clips for an editor to review. Faster-Whisper timestamps the speech, Qwen selects highlights **within those timestamps**, and FFmpeg renders the vertical drafts.
+![Python](https://img.shields.io/badge/Python-244C78?style=flat&logo=python&logoColor=white) ![Faster-Whisper](https://img.shields.io/badge/Faster--Whisper-00796B?style=flat) ![Qwen2.5](https://img.shields.io/badge/Qwen2.5-5C4BA4?style=flat) ![FFmpeg](https://img.shields.io/badge/FFmpeg-186443?style=flat&logo=ffmpeg&logoColor=white)
 
-In a local CPU test, ReelPilot turned a 68-second synthetic recording into **two captioned reels** at 720 × 1280. All 14 unit tests and 10 integration checks passed.
+Turn a long recording into **captioned clips** for an editor to review. Faster-Whisper timestamps speech, Qwen selects highlights within those timestamps, and FFmpeg renders vertical drafts.
+
+[![ReelPilot AI export library with captioned vertical video previews and download controls](https://raw.githubusercontent.com/Faradin94/ReelPilot-AI/main/assets/screenshots/04-export-library-delivery-management.png)](https://github.com/Faradin94/ReelPilot-AI)
+
+In a local CPU test, a 68-second synthetic recording produced **two 720 × 1280 reels**. All 14 unit tests and 10 integration checks passed.
 
 [View the studio](https://github.com/Faradin94/ReelPilot-AI#visual-showcase) · [Compare the source and clips](https://github.com/Faradin94/ReelPilot-AI#product-walkthrough)
 
+---
+
 ### [GroundedCheck](https://github.com/Faradin94/GroundedCheck) · AI answer verification
 
-A store allows 30 days for returns and 14 days for exchanges. If an AI reply promises 30 days for both, GroundedCheck flags the exchange claim and shows **the policy sentence that contradicts it**. It also flags claims the policy leaves unanswered, such as whether shipping is free.
+![Python](https://img.shields.io/badge/Python-244C78?style=flat&logo=python&logoColor=white) ![unittest](https://img.shields.io/badge/unittest-00796B?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-725319?style=flat&logo=javascript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-5C4BA4?style=flat&logo=css&logoColor=white)
 
-The public Python checker passed **18 of 18 automated tests**. The premium web app lets reviewers inspect each claim alongside its evidence on desktop and mobile.
+Check AI answers **one claim at a time**. If a policy allows 30 days for returns and 14 for exchanges, GroundedCheck flags a 30-day exchange promise and shows the conflicting sentence.
+
+[![GroundedCheck premium interface reviewing four claims against a return policy, with two supported claims, one contradiction and one unsupported claim](https://raw.githubusercontent.com/Faradin94/GroundedCheck/main/docs/light.jpg)](https://github.com/Faradin94/GroundedCheck)
+
+The public Python checker passed **18 of 18 automated tests**. The screenshot shows the private premium interface for desktop and mobile review.
 
 [See the policy example](https://github.com/Faradin94/GroundedCheck#see-it-in-action) · [Explore the premium interface](https://github.com/Faradin94/GroundedCheck#premium-product-gallery)
 
